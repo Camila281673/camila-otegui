@@ -6,6 +6,7 @@ const SITE = 'https://camila-otegui.vercel.app';
 const EMAIL = 'vcotegui@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/vcotegui';
 const GITHUB = 'https://github.com/Camila281673';
+const PREVIEW = 2; // proyectos que se muestran en la página principal
 const START = 2019, END = 2027;
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -61,7 +62,7 @@ function shell(c, m, main) {
 <a class="skip" href="#main">${esc(c.skip)}</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="${c.path}">Camila Otegui</a>
-  <nav aria-label="${esc(c.menuLabel)}">${c.nav.map(([h, l]) => `<a href="${m.home ? h : c.path + h}">${esc(l)}</a>`).join('')}</nav>
+  <nav aria-label="${esc(c.menuLabel)}">${c.nav.map(([h, l]) => `<a href="${m.home ? h : h === '#proyectos' ? c.projectsPath : c.path + h}">${esc(l)}</a>`).join('')}</nav>
   <div class="tools-top"><a href="${m[c.otherLang]}" lang="${c.otherLang}" hreflang="${c.otherLang}">${esc(c.otherLabel)}</a>
   <button type="button" id="theme" aria-label="${esc(c.themeLabel)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
 </div></header>
@@ -94,10 +95,10 @@ function loadProjects(dir) {
 const text = (p, c) => p[c.lang] || p.es;
 const asset = (p, f) => `/proyectos/${p.slug}/${encodeURIComponent(f)}`;
 
-function card(c, p) {
+function card(c, p, h) {
   const t = text(p, c), cover = p.cover || p.images[0];
   return `<li><a href="${c.projectsPath}${p.slug}/">${cover ? `<img src="${asset(p, cover)}" alt="" loading="lazy">` : ''}
-    <h3>${esc(t.titulo)}</h3><p>${esc(t.resumen)}</p><p class="dates">${(p.herramientas || []).map(esc).join(', ')}</p><span class="link">${esc(c.seeProject)}</span></a></li>`;
+    <${h}>${esc(t.titulo)}</${h}><p>${esc(t.resumen)}</p><p class="dates">${(p.herramientas || []).map(esc).join(', ')}</p><span class="link">${esc(c.seeProject)}</span></a></li>`;
 }
 
 function projectPage(c, p) {
@@ -109,7 +110,7 @@ function projectPage(c, p) {
     image: p.cover && !/svg$/i.test(p.cover) ? asset(p, p.cover) : ''
   }, `
   <article class="wrap detail">
-    <p><a href="${c.path}#proyectos">${esc(c.allProjects)}</a></p>
+    <p><a href="${c.projectsPath}">${esc(c.allProjects)}</a></p>
     <h1>${esc(t.titulo)}</h1>
     <p class="lead">${esc(t.resumen)}</p>
     ${links.length ? `<p class="actions">${links.map(([u, l], i) => `<a class="btn${i ? '' : ' primary'}" href="${esc(u)}">${esc(l)}</a>`).join('')}</p>` : ''}
@@ -122,6 +123,12 @@ function projectPage(c, p) {
     ${p.images.map(f => `<figure><a href="${asset(p, f)}"><img src="${asset(p, f)}" alt="${esc(captions[f] || t.titulo)}" loading="lazy"></a>${captions[f] ? `<figcaption>${esc(captions[f])}</figcaption>` : ''}</figure>`).join('')}
     ${p.pdfs.map(f => `<section class="viewer"><header><h2>${esc(c.doc)}</h2><a href="${asset(p, f)}">${esc(c.openPdf)}</a></header><iframe src="${asset(p, f)}" title="${esc(f)}" loading="lazy"></iframe></section>`).join('')}
   </article>`);
+}
+
+function projectsPage(c, projects) {
+  return shell(c, { title: `${c.projectsTitle} | Camila Otegui`, description: c.projectsLead, es: '/proyectos/', en: '/en/projects/' }, `
+  <div class="wrap detail"><h1>${esc(c.projectsTitle)}</h1><p class="lead">${esc(c.projectsLead)}</p>
+    <ul class="cards">${projects.map(p => card(c, p, 'h2')).join('')}</ul></div>`);
 }
 
 function page(c, projects) {
@@ -139,8 +146,9 @@ function page(c, projects) {
   <section class="wrap" id="experiencia"><h2>${esc(c.expTitle)}</h2>
     ${c.jobs.map(j => `<article class="job" id="${j.id}"><header><h3>${esc(j.company)}</h3><p>${esc(j.role)}</p><p class="dates">${esc(j.dates)}</p></header><div class="groups">${groups(j)}</div></article>`).join('')}
   </section>
-  <section class="projects" id="proyectos"><div class="wrap"><h2>${esc(c.projectsTitle)}</h2><p class="intro">${esc(c.projectsIntro)}</p>
-    <ul class="cards">${projects.map(p => card(c, p)).join('')}</ul></div></section>
+  <section class="projects" id="proyectos"><div class="wrap" id="proyecto"><h2>${esc(c.projectsTitle)}</h2><p class="intro">${esc(c.projectsIntro)}</p>
+    <ul class="cards">${projects.slice(0, PREVIEW).map(p => card(c, p, 'h3')).join('')}</ul>
+    <p class="actions"><a class="btn" href="${c.projectsPath}">${esc(c.seeAllProjects)}</a></p></div></section>
   <section class="wrap" id="formacion"><h2>${esc(c.eduTitle)}</h2>
     <ul class="edu">${c.education.map(e => `<li><h3>${esc(e.name)}</h3><p>${esc(e.place)}</p><p class="dates">${esc(e.dates)}</p>${e.text ? `<p class="about">${esc(e.text)}</p>` : ''}</li>`).join('')}</ul>
   </section>
@@ -189,6 +197,7 @@ for (const lang of ['es', 'en']) {
   const c = JSON.parse(fs.readFileSync(path.join(root, 'content', lang + '.json'), 'utf8'));
   const write = (url, html) => { const d = path.join(dist, url); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); };
   write(c.path, page(c, projects));
+  write(c.projectsPath, projectsPage(c, projects));
   for (const p of projects) write(c.projectsPath + p.slug, projectPage(c, p));
   fs.writeFileSync(path.join(print, lang + '.html'), printCv(c));
 }
