@@ -6,8 +6,8 @@
   "otherLang": "es",
   "pdf": "/CV_Camila_Otegui_EN.pdf",
   "title": "Camila Otegui, data analyst",
-  "description": "Data analyst based in A Coruña, Spain. ETL, Power BI, Python and automation on real operational data.",
-  "role": "Data analyst",
+  "description": "Data analyst based in A Coruña, Spain. Power BI, SQL, Python, ETL, PySpark, Databricks, machine learning and applied AI on real operational data.",
+  "role": "Data analyst | BI, ETL, machine learning and applied AI",
   "skip": "Skip to content",
   "themeLabel": "Switch between light and dark theme",
   "menuLabel": "Sections",
@@ -33,8 +33,8 @@
       "Contact"
     ]
   ],
-  "headline": "I analyze data, and I know the systems that produce it.",
-  "lead": "I'm Camila Otegui, a data analyst. I build ETL processes, Power BI models and automations on real operational data. I come from technical support, so I know how data is generated and where it tends to break.",
+  "headline": "I turn scattered data into models and dashboards for better decisions.",
+  "lead": "I'm Camila Otegui, a data analyst. I work with Power BI, SQL, Python and ETL processes on real operational data, and I apply machine learning and AI. I also know the infrastructure that produces the data.",
   "facts": [
     "A Coruña, Spain",
     "Work permit in Spain",
@@ -43,72 +43,6 @@
   "photoAlt": "Portrait of Camila Otegui",
   "download": "Download CV",
   "write": "Email me",
-  "timelineTitle": "My path, from 2019 to today",
-  "timelineNote": "Faded ends mark dates known only by year.",
-  "work": "Work",
-  "study": "Studies",
-  "timeline": [
-    {
-      "label": "República Microfinanzas",
-      "sub": "Administration",
-      "dates": "2019 – 2021",
-      "href": "#republica",
-      "kind": "work",
-      "from": 2019,
-      "to": 2022,
-      "fadeIn": true,
-      "fadeOut": true
-    },
-    {
-      "label": "CIEMSA",
-      "sub": "Traffic control",
-      "dates": "2022 – 2024",
-      "href": "#ciemsa",
-      "kind": "work",
-      "from": 2022,
-      "to": 2025,
-      "fadeIn": true,
-      "fadeOut": true
-    },
-    {
-      "label": "B.Sc. in Information Systems",
-      "sub": "ORT Uruguay",
-      "dates": "2023 – 2026",
-      "href": "#formacion",
-      "kind": "study",
-      "from": 2023,
-      "to": 2027,
-      "fadeIn": true,
-      "fadeOut": true
-    },
-    {
-      "label": "Her-Labs",
-      "sub": "Cybersecurity",
-      "dates": "Dec 2023 – Apr 2025",
-      "href": "#herlabs",
-      "kind": "work",
-      "from": 2023.917,
-      "to": 2025.333
-    },
-    {
-      "label": "Foxsys",
-      "sub": "Automation and data",
-      "dates": "Apr 2024 – Sep 2026",
-      "href": "#foxsys",
-      "kind": "work",
-      "from": 2024.25,
-      "to": 2026.75
-    },
-    {
-      "label": "Diploma in Data and AI",
-      "sub": "UTEC and Tec de Monterrey",
-      "dates": "Mar – Dec 2026",
-      "href": "#formacion",
-      "kind": "study",
-      "from": 2026.167,
-      "to": 2027
-    }
-  ],
   "expTitle": "Experience",
   "jobs": [
     {
@@ -120,17 +54,18 @@
         {
           "name": "Data and BI",
           "items": [
-            "Developed ETL processes that consolidate operational data from multiple sources (telephony database, Excel exports), cleaned and transformed in Power Query.",
-            "Designed Power BI models and dashboards on operational demand, handling times, incidents, resolution trends and uptime. Engineering and Management used them to prioritize and allocate resources.",
+            "Built the Engineering KPI dashboard in Power BI (incident volume, response times and trends), used by management to prioritize initiatives and make decisions.",
+            "Designed Power BI data models to analyze operational demand, handling times and equipment uptime.",
+            "Developed ETL processes that consolidate data from multiple sources (telephony database, Excel exports), cleaned and transformed in Power Query.",
             "Extracted and analyzed SAP data for administrative and operational processes."
           ]
         },
         {
-          "name": "Automation",
+          "name": "AI and automation",
           "items": [
-            "Replaced manual spreadsheet work with Google Apps Script automations that process, validate and sync data between systems.",
+            "Integrated LLM-based AI assistants, configured with internal documentation and data, to automate answers to recurring queries.",
             "Implemented event-driven flows in Node-RED integrating REST APIs, which reduced manual intervention.",
-            "Integrated LLM-based assistants, configured with internal documentation, to answer recurring operational queries."
+            "Replaced manual spreadsheet work with Google Apps Script automations that process, validate and sync data between systems."
           ]
         },
         {
@@ -199,7 +134,7 @@
     ],
     [
       "Evaluation",
-      "Models compared against simple baselines, with results by customer category."
+      "Time-based validation with an expanding window, and models compared against simple baselines, with results by customer category."
     ],
     [
       "Delivery",
@@ -212,7 +147,7 @@
       "name": "Diploma in Data Analytics and Applied AI",
       "place": "UTEC and Tecnológico de Monterrey, 340 hours",
       "dates": "Mar – Dec 2026",
-      "text": "Python, data engineering, machine learning, deep learning, NLP, LLMs, RAG, agents and advanced Power BI with Microsoft Fabric."
+      "text": "Data engineering: Python, SQL, database modeling, ETL and Kedro pipelines. Analysis and BI: statistics, exploratory analysis, Power BI, data storytelling and Microsoft Fabric. AI: machine learning, deep learning with PyTorch, NLP, Big Data with PySpark, LLMs, RAG and agents."
     },
     {
       "name": "Coursework towards a B.Sc. in Information Systems",
@@ -230,15 +165,19 @@
   "tools": [
     [
       "Analysis and BI",
-      "Power BI, Power Query, SQL, Microsoft Fabric"
+      "Power BI, Power Query, SQL, Microsoft Fabric, data modeling, data storytelling"
     ],
     [
-      "Data engineering and ML",
-      "Python, PySpark, Databricks, Kedro, Google Cloud"
+      "Data engineering",
+      "Python, ETL, PySpark, Databricks, Kedro, Google Cloud"
+    ],
+    [
+      "Machine learning and AI",
+      "PyTorch, deep learning, NLP, LLMs, RAG, agents"
     ],
     [
       "Automation",
-      "Google Apps Script, Node-RED, REST APIs, LLMs, Git and GitHub"
+      "Google Apps Script, Node-RED, REST APIs, Git and GitHub"
     ],
     [
       "Infrastructure",
@@ -250,8 +189,8 @@
     ]
   ],
   "contactTitle": "Let's talk",
-  "contactText": "I'm looking for a team where data supports real decisions.",
-  "summary": "Data analyst with hands-on experience in ETL, modeling and visualization on real operational data. I have built processes from multiple sources, designed Power BI models for Engineering and Management, and contributed to a forecasting project with time-based validation on Databricks. My background in technical support helps me understand the processes that generate data and where they fail.",
+  "contactText": "I'm looking for Data Analyst, BI or Data Engineer roles, and also for systems or IT support roles.",
+  "summary": "Data analyst with experience in ETL, modeling, visualization and automation on real operational data. At Foxsys I built the Engineering KPI dashboard in Power BI, data models, ETL processes and LLM-based AI assistants. During the Diploma I took part in a team project to forecast demand on Databricks. I also know the infrastructure that produces the data.",
   "summaryTitle": "Profile",
   "projShort": "Capstone project",
   "projectsTitle": "Projects",
