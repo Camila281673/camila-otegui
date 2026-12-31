@@ -1,0 +1,69 @@
+{
+  "orden": 2,
+  "herramientas": [
+    "Python",
+    "Databricks",
+    "PySpark",
+    "Kedro"
+  ],
+  "es": {
+    "titulo": "Predecir la demanda semanal de una terminal de carga aeroportuaria",
+    "fecha": "2026",
+    "resumen": "Proyecto final en equipo del Diplomado: anticipar la carga de trabajo de la semana siguiente con datos reales.",
+    "descripcion": [
+      "Proyecto final en equipo del Diplomado, con datos reales. La pregunta: ¿se puede anticipar la carga de trabajo de la semana siguiente para organizar mejor al equipo?",
+      "Los datos son de una empresa, por eso aquí se muestra el método y no los resultados."
+    ],
+    "puntos": [
+      [
+        "Datos",
+        "ETL reproducible en Python, Kedro y PySpark sobre Databricks."
+      ],
+      [
+        "Variables",
+        "Rezagos, estadísticas móviles y codificación cíclica del calendario."
+      ],
+      [
+        "Evaluación",
+        "Comparación de modelos contra referencias simples, con resultados por categoría de cliente."
+      ],
+      [
+        "Entrega",
+        "Una cota superior de demanda, una alerta de semana de mayor carga y una regla de calendario para operaciones."
+      ]
+    ],
+    "imagenes": {
+      "validacion.svg": "Ocho cortes en el tiempo. En cada uno el modelo aprende solo del pasado, se descartan 7 días para no filtrar información y se evalúa con lo que viene después. Esquema ilustrativo, no está a escala."
+    }
+  },
+  "en": {
+    "titulo": "Forecasting weekly demand at an airport cargo terminal",
+    "fecha": "2026",
+    "resumen": "Team capstone project for the Diploma: anticipating next week's workload with real data.",
+    "descripcion": [
+      "Team capstone project for the Diploma, using real data. The question: can next week's workload be anticipated, so the team can be organized better?",
+      "The data belongs to a company, so this page shows the method rather than the results."
+    ],
+    "puntos": [
+      [
+        "Data",
+        "Reproducible ETL in Python, Kedro and PySpark on Databricks."
+      ],
+      [
+        "Features",
+        "Lags, rolling statistics and cyclical encoding of the calendar."
+      ],
+      [
+        "Evaluation",
+        "Models compared against simple baselines, with results by customer category."
+      ],
+      [
+        "Delivery",
+        "An upper bound for demand, a busier-week alert and a calendar rule for operations."
+      ]
+    ],
+    "imagenes": {
+      "validacion.svg": "Eight cuts in time. In each one the model learns only from the past, 7 days are dropped so no information leaks, and it is evaluated on what comes next. Illustrative diagram, not to scale."
+    }
+  }
+}
