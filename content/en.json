@@ -271,5 +271,7 @@
   "video": "Watch the video",
   "doc": "Document",
   "openPdf": "Open the PDF",
-  "toolsUsed": "Tools"
+  "toolsUsed": "Tools",
+  "seeAllProjects": "See all projects",
+  "projectsLead": "Data, automation and AI work. Pick one to see how it works."
 }

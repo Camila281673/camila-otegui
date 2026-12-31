@@ -271,5 +271,7 @@
   "video": "Ver el video",
   "doc": "Documento",
   "openPdf": "Abrir el PDF",
-  "toolsUsed": "Herramientas"
+  "toolsUsed": "Herramientas",
+  "seeAllProjects": "Ver todos los proyectos",
+  "projectsLead": "Trabajos de datos, automatización e IA. Elige uno para ver cómo funciona."
 }
