@@ -47,6 +47,11 @@ function education(c) {
   return `<div class="win json">${bar(k[4], 'JSON')}<div class="code">${line(0, '[')}${c.education.map((e, i) => one(e, i === c.education.length - 1)).join('')}${line(0, ']')}</div></div>`;
 }
 
+const letter = r => `<div class="win letter">${bar(r.file, 'Markdown')}<div><blockquote><p>${esc(r.quote)}</p></blockquote>
+  <p class="by"><strong>${esc(r.name)}</strong><span>${esc(r.role)}</span></p>
+  <details><summary>${esc(r.more)}</summary>${r.text.map(t => `<p>${esc(t)}</p>`).join('')}<p class="dates">${esc(r.note)}</p></details></div>
+  <div class="second"><blockquote><p>${esc(r.second.quote)}</p></blockquote><p class="by"><strong>${esc(r.second.name)}</strong><span>${esc(r.second.role)}</span></p></div></div>`;
+
 const waves = `<svg class="waves" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M0 250C150 330 250 120 420 210S700 470 880 330 1180 90 1440 240"/><path d="M0 640C190 520 310 760 520 610S860 380 1040 520 1290 640 1440 430"/><path d="M0 800C260 860 420 660 640 760S1090 860 1440 700"/></svg>`;
 
 // Marco común de todas las páginas. m: título, descripción y rutas en cada idioma.
@@ -68,7 +73,9 @@ function shell(c, m, main) {
 <meta property="og:url" content="${SITE}${m[c.lang]}">
 <meta property="og:image" content="${SITE}${m.image || `/img/og-${c.lang}.png`}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -164,6 +171,7 @@ function page(c, projects) {
   <section class="wrap" id="experiencia"><h2>${esc(c.expTitle)}. <span>${esc(c.expIntro)}</span></h2>
     <p class="cmd" aria-hidden="true"><b>$</b> git log --graph ${esc(c.gitName)}</p>
     <ol class="log">${c.jobs.map((j, i) => commit(c, j, i)).join('')}</ol></section>
+  <section class="wrap" id="recomendacion"><h2>${esc(c.recommendation.title)}. <span>${esc(c.recommendation.intro)}</span></h2>${letter(c.recommendation)}</section>
   <section class="wrap" id="herramientas"><h2>${esc(c.toolsTitle)}. <span>${esc(c.toolsIntro)}</span></h2>${notebook(c)}</section>
   <section class="wrap" id="formacion"><h2>${esc(c.eduTitle)}. <span>${esc(c.eduIntro)}</span></h2>${education(c)}</section>
   <section class="wrap" id="contacto"><h2>${esc(c.contactTitle)}</h2>
