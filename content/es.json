@@ -1,87 +1,275 @@
 {
-  "lang": "es", "path": "/", "otherPath": "/en/", "otherLabel": "English", "otherLang": "en",
+  "lang": "es",
+  "path": "/",
+  "otherPath": "/en/",
+  "otherLabel": "English",
+  "otherLang": "en",
   "pdf": "/CV_Camila_Otegui_ES.pdf",
   "title": "Camila Otegui, analista de datos",
   "description": "Analista de datos en A Coruña. ETL, Power BI, Python y automatización sobre datos operativos reales.",
   "role": "Analista de datos",
-  "skip": "Saltar al contenido", "themeLabel": "Cambiar tema claro u oscuro", "menuLabel": "Secciones",
-  "nav": [["#experiencia", "Experiencia"], ["#proyecto", "Proyecto"], ["#formacion", "Formación"], ["#herramientas", "Herramientas"], ["#contacto", "Contacto"]],
+  "skip": "Saltar al contenido",
+  "themeLabel": "Cambiar tema claro u oscuro",
+  "menuLabel": "Secciones",
+  "nav": [
+    [
+      "#experiencia",
+      "Experiencia"
+    ],
+    [
+      "#proyectos",
+      "Proyectos"
+    ],
+    [
+      "#formacion",
+      "Formación"
+    ],
+    [
+      "#herramientas",
+      "Herramientas"
+    ],
+    [
+      "#contacto",
+      "Contacto"
+    ]
+  ],
   "headline": "Analizo datos y conozco de cerca los sistemas que los generan.",
   "lead": "Soy Camila Otegui, analista de datos. Construyo procesos ETL, modelos en Power BI y automatizaciones sobre datos operativos reales. Vengo del soporte técnico, así que sé cómo se generan los datos y dónde suelen fallar.",
-  "facts": ["A Coruña, España", "Permiso de trabajo en España", "Disponibilidad inmediata"],
+  "facts": [
+    "A Coruña, España",
+    "Permiso de trabajo en España",
+    "Disponibilidad inmediata"
+  ],
   "photoAlt": "Retrato de Camila Otegui",
-  "download": "Descargar CV", "write": "Escribirme",
+  "download": "Descargar CV",
+  "write": "Escribirme",
   "timelineTitle": "Mi trayectoria, de 2019 a hoy",
   "timelineNote": "Los extremos difuminados indican fechas que se conocen solo por año.",
-  "work": "Trabajo", "study": "Estudios",
+  "work": "Trabajo",
+  "study": "Estudios",
   "timeline": [
-    {"label": "República Microfinanzas", "sub": "Administración", "dates": "2019 – 2021", "href": "#republica", "kind": "work", "from": 2019, "to": 2022, "fadeIn": true, "fadeOut": true},
-    {"label": "CIEMSA", "sub": "Control de tránsito", "dates": "2022 – 2024", "href": "#ciemsa", "kind": "work", "from": 2022, "to": 2025, "fadeIn": true, "fadeOut": true},
-    {"label": "Licenciatura en Sistemas", "sub": "ORT Uruguay", "dates": "2023 – en curso", "href": "#formacion", "kind": "study", "from": 2023, "to": 2027, "fadeIn": true},
-    {"label": "Her-Labs", "sub": "Ciberseguridad", "dates": "dic. 2023 – abr. 2025", "href": "#herlabs", "kind": "work", "from": 2023.917, "to": 2025.333},
-    {"label": "Foxsys", "sub": "Automatización y datos", "dates": "abr. 2024 – sept. 2026", "href": "#foxsys", "kind": "work", "from": 2024.25, "to": 2026.75},
-    {"label": "Diplomado en Datos e IA", "sub": "UTEC y Tec de Monterrey", "dates": "mar. – dic. 2026", "href": "#formacion", "kind": "study", "from": 2026.167, "to": 2027}
+    {
+      "label": "República Microfinanzas",
+      "sub": "Administración",
+      "dates": "2019 – 2021",
+      "href": "#republica",
+      "kind": "work",
+      "from": 2019,
+      "to": 2022,
+      "fadeIn": true,
+      "fadeOut": true
+    },
+    {
+      "label": "CIEMSA",
+      "sub": "Control de tránsito",
+      "dates": "2022 – 2024",
+      "href": "#ciemsa",
+      "kind": "work",
+      "from": 2022,
+      "to": 2025,
+      "fadeIn": true,
+      "fadeOut": true
+    },
+    {
+      "label": "Licenciatura en Sistemas",
+      "sub": "ORT Uruguay",
+      "dates": "2023 – en curso",
+      "href": "#formacion",
+      "kind": "study",
+      "from": 2023,
+      "to": 2027,
+      "fadeIn": true
+    },
+    {
+      "label": "Her-Labs",
+      "sub": "Ciberseguridad",
+      "dates": "dic. 2023 – abr. 2025",
+      "href": "#herlabs",
+      "kind": "work",
+      "from": 2023.917,
+      "to": 2025.333
+    },
+    {
+      "label": "Foxsys",
+      "sub": "Automatización y datos",
+      "dates": "abr. 2024 – sept. 2026",
+      "href": "#foxsys",
+      "kind": "work",
+      "from": 2024.25,
+      "to": 2026.75
+    },
+    {
+      "label": "Diplomado en Datos e IA",
+      "sub": "UTEC y Tec de Monterrey",
+      "dates": "mar. – dic. 2026",
+      "href": "#formacion",
+      "kind": "study",
+      "from": 2026.167,
+      "to": 2027
+    }
   ],
   "expTitle": "Experiencia",
   "jobs": [
-    {"id": "foxsys", "company": "Foxsys", "role": "Técnico N1 a N2, Automatización y Datos", "dates": "abr. 2024 – sept. 2026",
-     "groups": [
-       {"name": "Datos y BI", "items": [
-         "Desarrollé procesos ETL que consolidan datos de Oracle Database, telefonía y Excel, con limpieza y transformación en Power Query.",
-         "Modelé esquemas y estructuras JSON con Hackolade.",
-         "Diseñé modelos y dashboards en Power BI sobre demanda operativa, tiempos de atención, incidentes y uptime. Ingeniería y Gerencia los usaban para priorizar y asignar recursos.",
-         "Extraje y analicé datos de SAP para procesos administrativos y operativos."]},
-       {"name": "Automatización", "items": [
-         "Reemplacé trabajo manual en planillas con automatismos en Google Apps Script que procesan, validan y sincronizan datos entre sistemas.",
-         "Implementé flujos event-driven en Node-RED integrando APIs REST.",
-         "Integré asistentes basados en LLMs, configurados con documentación interna, para responder consultas operativas recurrentes."]},
-       {"name": "Operación", "items": [
-         "Monitoricé máquinas virtuales, racks y redes Wi-Fi con Zabbix.",
-         "Resolví incidentes críticos en guardias on-call, con reportes de cierre.",
-         "Armé la base de conocimiento y los SOPs que estandarizan el diagnóstico del equipo."]}
-     ]},
-    {"id": "herlabs", "company": "Her-Labs", "role": "Pasante, Ciberseguridad e Infraestructura (remoto)", "dates": "dic. 2023 – abr. 2025",
-     "groups": [{"items": [
-       "Evalué vulnerabilidades con OpenVAS (Greenbone) y comparé los hallazgos entre períodos para medir la efectividad de las remediaciones.",
-       "Analicé configuraciones de seguridad de red: VLANs, autenticación y SNMP.",
-       "Monitoricé sistemas con Prometheus y Grafana, y analicé tráfico con Wireshark."]}]},
-    {"id": "ciemsa", "company": "CIEMSA", "role": "Operador Técnico, Centro de Control de Tránsito", "dates": "2022 – 2024",
-     "groups": [{"items": [
-       "Seguí el flujo de tránsito en tiempo real con cámaras y métricas, y ajusté planes semafóricos ante incidentes y cambios de demanda.",
-       "Actualicé paneles informativos en ruta y di soporte remoto a técnicos de campo.",
-       "Documenté estado, incidencias y acciones en reportes operativos continuos."]}]},
-    {"id": "republica", "company": "República Microfinanzas", "role": "Auxiliar Administrativo", "dates": "2019 – 2021",
-     "groups": [{"items": ["Gestioné atención al cliente, pagos, facturación, cobranzas, arqueo de caja y conciliación bancaria."]}]}
+    {
+      "id": "foxsys",
+      "company": "Foxsys",
+      "role": "Técnico N1 a N2, Automatización y Datos",
+      "dates": "abr. 2024 – sept. 2026",
+      "groups": [
+        {
+          "name": "Datos y BI",
+          "items": [
+            "Desarrollé procesos ETL que consolidan datos de Oracle Database, telefonía y Excel, con limpieza y transformación en Power Query.",
+            "Modelé esquemas y estructuras JSON con Hackolade.",
+            "Diseñé modelos y dashboards en Power BI sobre demanda operativa, tiempos de atención, incidentes y uptime. Ingeniería y Gerencia los usaban para priorizar y asignar recursos.",
+            "Extraje y analicé datos de SAP para procesos administrativos y operativos."
+          ]
+        },
+        {
+          "name": "Automatización",
+          "items": [
+            "Reemplacé trabajo manual en planillas con automatismos en Google Apps Script que procesan, validan y sincronizan datos entre sistemas.",
+            "Implementé flujos event-driven en Node-RED integrando APIs REST.",
+            "Integré asistentes basados en LLMs, configurados con documentación interna, para responder consultas operativas recurrentes."
+          ]
+        },
+        {
+          "name": "Operación",
+          "items": [
+            "Monitoricé máquinas virtuales, racks y redes Wi-Fi con Zabbix.",
+            "Resolví incidentes críticos en guardias on-call, con reportes de cierre.",
+            "Armé la base de conocimiento y los SOPs que estandarizan el diagnóstico del equipo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herlabs",
+      "company": "Her-Labs",
+      "role": "Pasante, Ciberseguridad e Infraestructura (remoto)",
+      "dates": "dic. 2023 – abr. 2025",
+      "groups": [
+        {
+          "items": [
+            "Evalué vulnerabilidades con OpenVAS (Greenbone) y comparé los hallazgos entre períodos para medir la efectividad de las remediaciones.",
+            "Analicé configuraciones de seguridad de red: VLANs, autenticación y SNMP.",
+            "Monitoricé sistemas con Prometheus y Grafana, y analicé tráfico con Wireshark."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciemsa",
+      "company": "CIEMSA",
+      "role": "Operador Técnico, Centro de Control de Tránsito",
+      "dates": "2022 – 2024",
+      "groups": [
+        {
+          "items": [
+            "Seguí el flujo de tránsito en tiempo real con cámaras y métricas, y ajusté planes semafóricos ante incidentes y cambios de demanda.",
+            "Actualicé paneles informativos en ruta y di soporte remoto a técnicos de campo.",
+            "Documenté estado, incidencias y acciones en reportes operativos continuos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "republica",
+      "company": "República Microfinanzas",
+      "role": "Auxiliar Administrativo",
+      "dates": "2019 – 2021",
+      "groups": [
+        {
+          "items": [
+            "Gestioné atención al cliente, pagos, facturación, cobranzas, arqueo de caja y conciliación bancaria."
+          ]
+        }
+      ]
+    }
   ],
   "projTitle": "Predecir la demanda semanal de una terminal de carga aeroportuaria",
-  "projIntro": "Proyecto final en equipo del Diplomado, con datos reales. La pregunta: ¿se puede anticipar la carga de trabajo de la semana siguiente para organizar mejor al equipo?",
   "projPoints": [
-    ["Datos", "ETL reproducible en Python, Kedro y PySpark sobre Databricks."],
-    ["Variables", "Rezagos, estadísticas móviles y codificación cíclica del calendario."],
-    ["Evaluación", "Comparación de modelos contra referencias simples, con resultados por categoría de cliente."],
-    ["Entrega", "Una cota superior de demanda, una alerta de semana de mayor carga y una regla de calendario para operaciones."]
+    [
+      "Datos",
+      "ETL reproducible en Python, Kedro y PySpark sobre Databricks."
+    ],
+    [
+      "Variables",
+      "Rezagos, estadísticas móviles y codificación cíclica del calendario."
+    ],
+    [
+      "Evaluación",
+      "Comparación de modelos contra referencias simples, con resultados por categoría de cliente."
+    ],
+    [
+      "Entrega",
+      "Una cota superior de demanda, una alerta de semana de mayor carga y una regla de calendario para operaciones."
+    ]
   ],
-  "valTitle": "Cómo lo validamos",
-  "valText": "Ocho cortes en el tiempo. En cada uno el modelo aprende solo del pasado, se descartan 7 días para no filtrar información y se evalúa con lo que viene después.",
-  "valLegend": ["Entrenamiento", "Embargo de 7 días", "Evaluación"],
-  "valCaption": "Esquema ilustrativo, no está a escala.",
   "eduTitle": "Formación",
   "education": [
-    {"name": "Diplomado en Analítica de Datos e IA Aplicada", "place": "UTEC y Tecnológico de Monterrey, 340 horas", "dates": "mar. – dic. 2026", "text": "Python, ingeniería de datos, machine learning, deep learning, NLP, LLMs, RAG, agentes y Power BI avanzado con Microsoft Fabric."},
-    {"name": "Licenciatura en Sistemas", "place": "Universidad ORT Uruguay", "dates": "2023 – en curso", "text": "Intercambio académico en la Facultad de Informática de la Universidade da Coruña."},
-    {"name": "Google Analytics 4", "place": "Google Skillshop", "dates": "dic. 2026"},
-    {"name": "Crea agentes basados en IA generativa con Vertex AI y Flutter", "place": "Google Cloud y Coursera", "dates": "may. 2026"}
+    {
+      "name": "Diplomado en Analítica de Datos e IA Aplicada",
+      "place": "UTEC y Tecnológico de Monterrey, 340 horas",
+      "dates": "mar. – dic. 2026",
+      "text": "Python, ingeniería de datos, machine learning, deep learning, NLP, LLMs, RAG, agentes y Power BI avanzado con Microsoft Fabric."
+    },
+    {
+      "name": "Licenciatura en Sistemas",
+      "place": "Universidad ORT Uruguay",
+      "dates": "2023 – en curso",
+      "text": "Intercambio académico en la Facultad de Informática de la Universidade da Coruña."
+    },
+    {
+      "name": "Google Analytics 4",
+      "place": "Google Skillshop",
+      "dates": "dic. 2026"
+    },
+    {
+      "name": "Crea agentes basados en IA generativa con Vertex AI y Flutter",
+      "place": "Google Cloud y Coursera",
+      "dates": "may. 2026"
+    }
   ],
   "toolsTitle": "Herramientas",
   "tools": [
-    ["Análisis y BI", "Power BI, Power Query, SQL, Google Analytics 4, Microsoft Fabric"],
-    ["Ingeniería de datos y ML", "Python (más de 3 años), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"],
-    ["Automatización", "Google Apps Script, Node-RED, APIs REST, LLMs, Git y GitHub"],
-    ["Infraestructura", "Zabbix, Grafana, Prometheus, Wireshark, OpenVAS, SAP"],
-    ["Idiomas", "Español nativo, inglés B2"]
+    [
+      "Análisis y BI",
+      "Power BI, Power Query, SQL, Google Analytics 4, Microsoft Fabric"
+    ],
+    [
+      "Ingeniería de datos y ML",
+      "Python (más de 3 años), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"
+    ],
+    [
+      "Automatización",
+      "Google Apps Script, Node-RED, APIs REST, LLMs, Git y GitHub"
+    ],
+    [
+      "Infraestructura",
+      "Zabbix, Grafana, Prometheus, Wireshark, OpenVAS, SAP"
+    ],
+    [
+      "Idiomas",
+      "Español nativo, inglés B2"
+    ]
   ],
   "contactTitle": "¿Hablamos?",
   "contactText": "Busco un equipo donde los datos sirvan para tomar decisiones reales.",
   "summary": "Analista de datos con experiencia práctica en ETL, modelado y visualización sobre datos operativos reales. Construí procesos desde múltiples fuentes, diseñé modelos en Power BI para Ingeniería y Gerencia, y participé en un proyecto de forecasting con validación cronológica en Databricks. Mi trayectoria en soporte técnico me permite entender los procesos que generan los datos y sus puntos de falla.",
-  "summaryTitle": "Perfil", "projShort": "Proyecto final"
+  "summaryTitle": "Perfil",
+  "projShort": "Proyecto final",
+  "projectsTitle": "Proyectos",
+  "projectsIntro": "Elige uno para verlo.",
+  "projectsPath": "/proyectos/",
+  "seeProject": "Ver proyecto",
+  "allProjects": "Todos los proyectos",
+  "demo": "Pruébalo aquí",
+  "fullscreen": "Abrir en pantalla completa",
+  "code": "Ver el código",
+  "site": "Abrir el proyecto",
+  "video": "Ver el video",
+  "doc": "Documento",
+  "openPdf": "Abrir el PDF",
+  "toolsUsed": "Herramientas"
 }
