@@ -1,0 +1,56 @@
+{
+  "orden": 1,
+  "herramientas": [
+    "Python",
+    "pandas",
+    "Streamlit",
+    "Claude API"
+  ],
+  "codigo": "https://github.com/Camila281673/copilot-despegar",
+  "es": {
+    "titulo": "Copilot para decidir a qué hotel llamar primero",
+    "fecha": "jun. 2026",
+    "resumen": "Detecta los hoteles que reciben visitas pero no reservas, explica por qué y propone el mensaje para contactarlos.",
+    "descripcion": [
+      "Ejercicio práctico de analista de IA, con un dataset de 500 hoteles. El equipo comercial no puede atender a todos, así que la herramienta ordena a quién contactar primero y con qué argumento.",
+      "La app original está hecha en Streamlit y puede redactar los mensajes con Claude. Esta es una versión para la web, que funciona con las mismas reglas y sin IA."
+    ],
+    "puntos": [
+      [
+        "Segmentar",
+        "Reglas que separan a los hoteles según la causa de su bajo rendimiento."
+      ],
+      [
+        "Medir",
+        "Un índice de engagement que combina conversión, fotos, disponibilidad y tarifas al día."
+      ],
+      [
+        "Actuar",
+        "Diagnóstico, acciones y borrador de mensaje para cada hotel. La persona revisa y decide."
+      ]
+    ]
+  },
+  "en": {
+    "titulo": "A copilot to decide which hotel to call first",
+    "fecha": "Jun 2026",
+    "resumen": "Finds hotels that get visits but no bookings, explains why, and drafts the message to contact them.",
+    "descripcion": [
+      "A practical AI analyst exercise using a dataset of 500 hotels. The sales team can't reach everyone, so the tool ranks who to contact first and with what argument.",
+      "The original app is built in Streamlit and can write the messages with Claude. This is a web version that runs on the same rules, without AI. The demo is in Spanish."
+    ],
+    "puntos": [
+      [
+        "Segment",
+        "Rules that group hotels by the cause of their low performance."
+      ],
+      [
+        "Measure",
+        "An engagement index combining conversion, photos, availability and up-to-date rates."
+      ],
+      [
+        "Act",
+        "Diagnosis, actions and a draft message for each hotel. A person reviews and decides."
+      ]
+    ]
+  }
+}
