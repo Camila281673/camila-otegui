@@ -1,5 +1,5 @@
 {
-  "orden": 2,
+  "orden": 1,
   "herramientas": [
     "Python",
     "Databricks",
@@ -25,7 +25,7 @@
       ],
       [
         "Evaluación",
-        "Comparación de modelos contra referencias simples, con resultados por categoría de cliente."
+        "Validación cronológica con ventana expansiva (expanding window) y comparación de modelos contra referencias simples, con resultados por categoría de cliente."
       ],
       [
         "Entrega",
@@ -55,7 +55,7 @@
       ],
       [
         "Evaluation",
-        "Models compared against simple baselines, with results by customer category."
+        "Time-based validation with an expanding window, and models compared against simple baselines, with results by customer category."
       ],
       [
         "Delivery",
