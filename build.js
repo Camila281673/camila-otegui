@@ -32,37 +32,25 @@ function timeline(c) {
   </section>`;
 }
 
-function validation(c) {
-  let r = '';
-  for (let i = 0; i < 8; i++) {
-    const y = i * 26, train = 150 + i * 50;
-    r += `<rect class="v-train" x="0" y="${y}" width="${train}" height="16" rx="3"/><rect class="v-gap" x="${train + 3}" y="${y + 6}" width="18" height="4"/><rect class="v-test" x="${train + 24}" y="${y}" width="70" height="16" rx="3"/>`;
-  }
-  return `<figure><h3>${esc(c.valTitle)}</h3><p>${esc(c.valText)}</p>
-    <svg viewBox="0 0 594 198" aria-hidden="true">${r}</svg>
-    <p class="legend"><span class="key train">${esc(c.valLegend[0])}</span><span class="key gap">${esc(c.valLegend[1])}</span><span class="key test">${esc(c.valLegend[2])}</span></p>
-    <figcaption>${esc(c.valCaption)}</figcaption></figure>`;
-}
-
 const groups = j => j.groups.map(g => `<div class="group">${g.name ? `<h4>${esc(g.name)}</h4>` : ''}${list(g.items)}</div>`).join('');
 
-function page(c) {
-  const es = c.lang === 'es' ? c.path : c.otherPath, en = c.lang === 'en' ? c.path : c.otherPath;
+// Marco común de todas las páginas. m: título, descripción y rutas en cada idioma.
+function shell(c, m, main) {
   return `<!doctype html>
 <html lang="${c.lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(c.title)}</title>
-<meta name="description" content="${esc(c.description)}">
-<link rel="canonical" href="${SITE}${c.path}">
-<link rel="alternate" hreflang="es" href="${SITE}${es}">
-<link rel="alternate" hreflang="en" href="${SITE}${en}">
+<title>${esc(m.title)}</title>
+<meta name="description" content="${esc(m.description)}">
+<link rel="canonical" href="${SITE}${m[c.lang]}">
+<link rel="alternate" hreflang="es" href="${SITE}${m.es}">
+<link rel="alternate" hreflang="en" href="${SITE}${m.en}">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="${esc(c.title)}">
-<meta property="og:description" content="${esc(c.description)}">
-<meta property="og:url" content="${SITE}${c.path}">
-<meta property="og:image" content="${SITE}/img/og-${c.lang}.png">
+<meta property="og:title" content="${esc(m.title)}">
+<meta property="og:description" content="${esc(m.description)}">
+<meta property="og:url" content="${SITE}${m[c.lang]}">
+<meta property="og:image" content="${SITE}${m.image || `/img/og-${c.lang}.png`}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
@@ -73,11 +61,71 @@ function page(c) {
 <a class="skip" href="#main">${esc(c.skip)}</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="${c.path}">Camila Otegui</a>
-  <nav aria-label="${esc(c.menuLabel)}">${c.nav.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}</nav>
-  <div class="tools-top"><a href="${c.otherPath}" lang="${c.otherLang}" hreflang="${c.otherLang}">${esc(c.otherLabel)}</a>
+  <nav aria-label="${esc(c.menuLabel)}">${c.nav.map(([h, l]) => `<a href="${m.home ? h : c.path + h}">${esc(l)}</a>`).join('')}</nav>
+  <div class="tools-top"><a href="${m[c.otherLang]}" lang="${c.otherLang}" hreflang="${c.otherLang}">${esc(c.otherLabel)}</a>
   <button type="button" id="theme" aria-label="${esc(c.themeLabel)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button></div>
 </div></header>
-<main id="main">
+<main id="main">${main}</main>
+<script src="/main.js" defer></script>
+</body>
+</html>`;
+}
+
+// Lee cada carpeta de projects/. Las que empiezan con "_" se ignoran.
+function loadProjects(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).filter(d => d.isDirectory() && d.name[0] !== '_').map(d => {
+    if (!/^[a-z0-9-]+$/.test(d.name)) throw new Error(`La carpeta "projects/${d.name}" solo puede usar minúsculas, números y guiones.`);
+    const file = path.join(dir, d.name, 'proyecto.json');
+    if (!fs.existsSync(file)) throw new Error(`Falta projects/${d.name}/proyecto.json`);
+    let p;
+    try { p = JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '')); } catch (e) { throw new Error(`projects/${d.name}/proyecto.json tiene un error: ${e.message}`); }
+    if (!p.es || !p.es.titulo || !p.es.resumen) throw new Error(`projects/${d.name}/proyecto.json necesita "es" con "titulo" y "resumen".`);
+    const files = fs.readdirSync(path.join(dir, d.name)).sort();
+    const images = files.filter(f => /\.(png|jpe?g|webp|gif|svg)$/i.test(f));
+    p.slug = d.name;
+    p.cover = images.find(f => /^portada\./i.test(f));
+    p.images = images.filter(f => f !== p.cover);
+    p.pdfs = files.filter(f => /\.pdf$/i.test(f));
+    p.demo = files.includes('demo.html');
+    return p;
+  }).sort((a, b) => (a.orden || 99) - (b.orden || 99));
+}
+
+const text = (p, c) => p[c.lang] || p.es;
+const asset = (p, f) => `/proyectos/${p.slug}/${encodeURIComponent(f)}`;
+
+function card(c, p) {
+  const t = text(p, c), cover = p.cover || p.images[0];
+  return `<li><a href="${c.projectsPath}${p.slug}/">${cover ? `<img src="${asset(p, cover)}" alt="" loading="lazy">` : ''}
+    <h3>${esc(t.titulo)}</h3><p>${esc(t.resumen)}</p><p class="dates">${(p.herramientas || []).map(esc).join(', ')}</p><span class="link">${esc(c.seeProject)}</span></a></li>`;
+}
+
+function projectPage(c, p) {
+  const t = text(p, c), captions = t.imagenes || {};
+  const links = [[p.web, c.site], [p.codigo, c.code], [p.video, c.video]].filter(l => /^https?:\/\//.test(l[0] || ''));
+  return shell(c, {
+    title: `${t.titulo} | Camila Otegui`, description: t.resumen,
+    es: `/proyectos/${p.slug}/`, en: `/en/projects/${p.slug}/`,
+    image: p.cover && !/svg$/i.test(p.cover) ? asset(p, p.cover) : ''
+  }, `
+  <article class="wrap detail">
+    <p><a href="${c.path}#proyectos">${esc(c.allProjects)}</a></p>
+    <h1>${esc(t.titulo)}</h1>
+    <p class="lead">${esc(t.resumen)}</p>
+    ${links.length ? `<p class="actions">${links.map(([u, l], i) => `<a class="btn${i ? '' : ' primary'}" href="${esc(u)}">${esc(l)}</a>`).join('')}</p>` : ''}
+    ${p.demo ? `<section class="viewer"><header><h2>${esc(c.demo)}</h2><a href="${asset(p, 'demo.html')}">${esc(c.fullscreen)}</a></header>
+      <iframe src="${asset(p, 'demo.html')}" title="${esc(t.titulo)}"></iframe></section>` : ''}
+    <div class="about-project"><div>${(t.descripcion || []).map(x => `<p>${esc(x)}</p>`).join('')}
+      <p class="dates">${t.fecha ? esc(t.fecha) : ''}</p></div>
+      <dl>${(t.puntos || []).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}
+      ${p.herramientas ? `<div><dt>${esc(c.toolsUsed)}</dt><dd>${p.herramientas.map(esc).join(', ')}</dd></div>` : ''}</dl></div>
+    ${p.images.map(f => `<figure><a href="${asset(p, f)}"><img src="${asset(p, f)}" alt="${esc(captions[f] || t.titulo)}" loading="lazy"></a>${captions[f] ? `<figcaption>${esc(captions[f])}</figcaption>` : ''}</figure>`).join('')}
+    ${p.pdfs.map(f => `<section class="viewer"><header><h2>${esc(c.doc)}</h2><a href="${asset(p, f)}">${esc(c.openPdf)}</a></header><iframe src="${asset(p, f)}" title="${esc(f)}" loading="lazy"></iframe></section>`).join('')}
+  </article>`);
+}
+
+function page(c, projects) {
+  return shell(c, { title: c.title, description: c.description, es: '/', en: '/en/', home: true }, `
   <section class="hero wrap">
     <div>
       <h1>${esc(c.headline)}</h1>
@@ -91,11 +139,8 @@ function page(c) {
   <section class="wrap" id="experiencia"><h2>${esc(c.expTitle)}</h2>
     ${c.jobs.map(j => `<article class="job" id="${j.id}"><header><h3>${esc(j.company)}</h3><p>${esc(j.role)}</p><p class="dates">${esc(j.dates)}</p></header><div class="groups">${groups(j)}</div></article>`).join('')}
   </section>
-  <section class="project" id="proyecto"><div class="wrap">
-    <div><h2>${esc(c.projTitle)}</h2><p class="intro">${esc(c.projIntro)}</p>
-      <dl>${c.projPoints.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
-    ${validation(c)}
-  </div></section>
+  <section class="projects" id="proyectos"><div class="wrap"><h2>${esc(c.projectsTitle)}</h2><p class="intro">${esc(c.projectsIntro)}</p>
+    <ul class="cards">${projects.map(p => card(c, p)).join('')}</ul></div></section>
   <section class="wrap" id="formacion"><h2>${esc(c.eduTitle)}</h2>
     <ul class="edu">${c.education.map(e => `<li><h3>${esc(e.name)}</h3><p>${esc(e.place)}</p><p class="dates">${esc(e.dates)}</p>${e.text ? `<p class="about">${esc(e.text)}</p>` : ''}</li>`).join('')}</ul>
   </section>
@@ -106,10 +151,7 @@ function page(c) {
     <a class="mail" href="mailto:${EMAIL}">${EMAIL}</a>
     <p class="actions"><a class="btn primary" href="${c.pdf}" download>${esc(c.download)}</a><a class="link" href="${LINKEDIN}">LinkedIn</a><a class="link" href="${GITHUB}">GitHub</a></p>
   </section>
-</main>
-<script src="/main.js" defer></script>
-</body>
-</html>`;
+`);
 }
 
 // Versión de una página para imprimir: de aquí salen los PDF (ver scripts/pdf.ps1).
@@ -141,9 +183,13 @@ const root = __dirname, dist = path.join(root, 'dist'), print = path.join(root, 
 copy(path.join(root, 'public'), dist);
 fs.mkdirSync(path.join(dist, 'en'), { recursive: true });
 fs.mkdirSync(print, { recursive: true });
+const projects = loadProjects(path.join(root, 'projects'));
+for (const p of projects) copy(path.join(root, 'projects', p.slug), path.join(dist, 'proyectos', p.slug));
 for (const lang of ['es', 'en']) {
   const c = JSON.parse(fs.readFileSync(path.join(root, 'content', lang + '.json'), 'utf8'));
-  fs.writeFileSync(path.join(dist, lang === 'es' ? 'index.html' : 'en/index.html'), page(c));
+  const write = (url, html) => { const d = path.join(dist, url); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, 'index.html'), html); };
+  write(c.path, page(c, projects));
+  for (const p of projects) write(c.projectsPath + p.slug, projectPage(c, p));
   fs.writeFileSync(path.join(print, lang + '.html'), printCv(c));
 }
 console.log('Sitio generado en dist/');
