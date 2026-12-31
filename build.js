@@ -7,31 +7,9 @@ const EMAIL = 'vcotegui@gmail.com';
 const LINKEDIN = 'https://www.linkedin.com/in/vcotegui';
 const GITHUB = 'https://github.com/Camila281673';
 const PREVIEW = 2; // proyectos que se muestran en la página principal
-const START = 2019, END = 2027;
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const pct = n => +(n * 100).toFixed(2) + '%';
 const list = items => `<ul>${items.map(i => `<li>${esc(i)}</li>`).join('')}</ul>`;
-
-function timeline(c) {
-  const years = [];
-  for (let y = START; y < END; y++) years.push(`<span>${y}</span>`);
-  const rows = c.timeline.map((t, i) => {
-    const len = t.to - t.from, w = 1 / len;
-    const mask = `linear-gradient(90deg, rgba(0,0,0,${t.fadeIn ? .12 : 1}) 0, #000 ${t.fadeIn ? pct(w) : 0}, #000 ${t.fadeOut ? pct(1 - w) : '100%'}, rgba(0,0,0,${t.fadeOut ? .12 : 1}) 100%)`;
-    return `<li><a class="row ${t.kind}" href="${t.href}">
-      <span class="row-label"><strong>${esc(t.label)}</strong> <span>${esc(t.sub)}</span></span>
-      <span class="track"><span class="bar" style="left:${pct((t.from - START) / (END - START))};width:${pct(len / (END - START))};--i:${i};-webkit-mask-image:${mask};mask-image:${mask}"></span></span>
-      <span class="row-dates">${esc(t.dates)}</span></a></li>`;
-  }).join('');
-  return `<section class="timeline wrap" aria-labelledby="t-title">
-    <div class="timeline-head"><h2 id="t-title">${esc(c.timelineTitle)}</h2>
-      <p class="legend"><span class="key work">${esc(c.work)}</span><span class="key study">${esc(c.study)}</span></p></div>
-    <div class="axis" aria-hidden="true"><div>${years.join('')}</div></div>
-    <ol>${rows}</ol>
-    <p class="note">${esc(c.timelineNote)}</p>
-  </section>`;
-}
 
 const groups = j => j.groups.map(g => `<div class="group">${g.name ? `<h4>${esc(g.name)}</h4>` : ''}${list(g.items)}</div>`).join('');
 
@@ -142,7 +120,6 @@ function page(c, projects) {
     <aside><img src="/img/camila.webp" width="327" height="299" alt="${esc(c.photoAlt)}">
       <ul>${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul></aside>
   </section>
-  ${timeline(c)}
   <section class="wrap" id="experiencia"><h2>${esc(c.expTitle)}</h2>
     ${c.jobs.map(j => `<article class="job" id="${j.id}"><header><h3>${esc(j.company)}</h3><p>${esc(j.role)}</p><p class="dates">${esc(j.dates)}</p></header><div class="groups">${groups(j)}</div></article>`).join('')}
   </section>
@@ -165,8 +142,8 @@ function page(c, projects) {
 // Versión de una página para imprimir: de aquí salen los PDF (ver scripts/pdf.ps1).
 function printCv(c) {
   return `<!doctype html><html lang="${c.lang}"><meta charset="utf-8"><title>${esc(c.title)}</title><style>
-@page{size:A4;margin:11mm 15mm}*{box-sizing:border-box;margin:0;padding:0}
-body{font:8.7pt/1.36 Arial,sans-serif;color:#12211f}h1{font-size:21pt;line-height:1.1}
+@page{size:A4;margin:9mm 14mm}*{box-sizing:border-box;margin:0;padding:0}
+body{font:8.5pt/1.32 Arial,sans-serif;color:#12211f}h1{font-size:21pt;line-height:1.1}
 h2{font-size:10.5pt;color:#0b6b63;border-bottom:1px solid #b9c7c3;margin:8pt 0 4pt;padding-bottom:1.5pt}
 h3{font-size:9.4pt;display:flex;justify-content:space-between;margin-top:4pt}h3 span{font-weight:400;color:#4c5f5c;font-size:8.5pt}
 h3 i{font-style:normal;font-weight:400;margin-left:4pt}ul{padding-left:11pt}.m{color:#4c5f5c}a{color:inherit;text-decoration:none}</style>
