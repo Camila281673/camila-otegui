@@ -19,12 +19,12 @@
     {"label": "CIEMSA", "sub": "Traffic control", "dates": "2022 – 2024", "href": "#ciemsa", "kind": "work", "from": 2022, "to": 2025, "fadeIn": true, "fadeOut": true},
     {"label": "B.Sc. in Information Systems", "sub": "ORT Uruguay", "dates": "2023 – in progress", "href": "#formacion", "kind": "study", "from": 2023, "to": 2027, "fadeIn": true},
     {"label": "Her-Labs", "sub": "Cybersecurity", "dates": "Dec 2023 – Apr 2025", "href": "#herlabs", "kind": "work", "from": 2023.917, "to": 2025.333},
-    {"label": "Foxsys", "sub": "Automation and data", "dates": "2024 – Sep 2026", "href": "#foxsys", "kind": "work", "from": 2024, "to": 2026.75, "fadeIn": true},
+    {"label": "Foxsys", "sub": "Automation and data", "dates": "Apr 2024 – Sep 2026", "href": "#foxsys", "kind": "work", "from": 2024.25, "to": 2026.75},
     {"label": "Diploma in Data and AI", "sub": "UTEC and Tec de Monterrey", "dates": "Mar – Dec 2026", "href": "#formacion", "kind": "study", "from": 2026.167, "to": 2027}
   ],
   "expTitle": "Experience",
   "jobs": [
-    {"id": "foxsys", "company": "Foxsys", "role": "L1 to L2 Technician, Automation and Data", "dates": "2024 – Sep 2026",
+    {"id": "foxsys", "company": "Foxsys", "role": "L1 to L2 Technician, Automation and Data", "dates": "Apr 2024 – Sep 2026",
      "groups": [
        {"name": "Data and BI", "items": [
          "Developed ETL processes that consolidate Oracle Database, telephony and Excel data, cleaned and transformed in Power Query.",
@@ -78,7 +78,7 @@
     ["Data engineering and ML", "Python (3+ years), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"],
     ["Automation", "Google Apps Script, Node-RED, REST APIs, LLMs, Git and GitHub"],
     ["Infrastructure", "Zabbix, Grafana, Prometheus, Wireshark, OpenVAS, SAP"],
-    ["Languages", "Native Spanish, intermediate English"]
+    ["Languages", "Native Spanish, English (B2)"]
   ],
   "contactTitle": "Let's talk",
   "contactText": "I'm looking for a team where data supports real decisions.",

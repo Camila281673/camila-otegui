@@ -19,12 +19,12 @@
     {"label": "CIEMSA", "sub": "Control de tránsito", "dates": "2022 – 2024", "href": "#ciemsa", "kind": "work", "from": 2022, "to": 2025, "fadeIn": true, "fadeOut": true},
     {"label": "Licenciatura en Sistemas", "sub": "ORT Uruguay", "dates": "2023 – en curso", "href": "#formacion", "kind": "study", "from": 2023, "to": 2027, "fadeIn": true},
     {"label": "Her-Labs", "sub": "Ciberseguridad", "dates": "dic. 2023 – abr. 2025", "href": "#herlabs", "kind": "work", "from": 2023.917, "to": 2025.333},
-    {"label": "Foxsys", "sub": "Automatización y datos", "dates": "2024 – sept. 2026", "href": "#foxsys", "kind": "work", "from": 2024, "to": 2026.75, "fadeIn": true},
+    {"label": "Foxsys", "sub": "Automatización y datos", "dates": "abr. 2024 – sept. 2026", "href": "#foxsys", "kind": "work", "from": 2024.25, "to": 2026.75},
     {"label": "Diplomado en Datos e IA", "sub": "UTEC y Tec de Monterrey", "dates": "mar. – dic. 2026", "href": "#formacion", "kind": "study", "from": 2026.167, "to": 2027}
   ],
   "expTitle": "Experiencia",
   "jobs": [
-    {"id": "foxsys", "company": "Foxsys", "role": "Técnico N1 a N2, Automatización y Datos", "dates": "2024 – sept. 2026",
+    {"id": "foxsys", "company": "Foxsys", "role": "Técnico N1 a N2, Automatización y Datos", "dates": "abr. 2024 – sept. 2026",
      "groups": [
        {"name": "Datos y BI", "items": [
          "Desarrollé procesos ETL que consolidan datos de Oracle Database, telefonía y Excel, con limpieza y transformación en Power Query.",
@@ -78,7 +78,7 @@
     ["Ingeniería de datos y ML", "Python (más de 3 años), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"],
     ["Automatización", "Google Apps Script, Node-RED, APIs REST, LLMs, Git y GitHub"],
     ["Infraestructura", "Zabbix, Grafana, Prometheus, Wireshark, OpenVAS, SAP"],
-    ["Idiomas", "Español nativo, inglés intermedio"]
+    ["Idiomas", "Español nativo, inglés B2"]
   ],
   "contactTitle": "¿Hablamos?",
   "contactText": "Busco un equipo donde los datos sirvan para tomar decisiones reales.",
