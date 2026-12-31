@@ -73,12 +73,13 @@
     {
       "label": "Licenciatura en Sistemas",
       "sub": "ORT Uruguay",
-      "dates": "2023 – en curso",
+      "dates": "2023 – 2026",
       "href": "#formacion",
       "kind": "study",
       "from": 2023,
       "to": 2027,
-      "fadeIn": true
+      "fadeIn": true,
+      "fadeOut": true
     },
     {
       "label": "Her-Labs",
@@ -119,9 +120,8 @@
         {
           "name": "Datos y BI",
           "items": [
-            "Desarrollé procesos ETL que consolidan datos de Oracle Database, telefonía y Excel, con limpieza y transformación en Power Query.",
-            "Modelé esquemas y estructuras JSON con Hackolade.",
-            "Diseñé modelos y dashboards en Power BI sobre demanda operativa, tiempos de atención, incidentes y uptime. Ingeniería y Gerencia los usaban para priorizar y asignar recursos.",
+            "Desarrollé procesos ETL que consolidan datos operativos de múltiples fuentes (base de datos de telefonía, exportaciones en Excel), con limpieza y transformación en Power Query.",
+            "Diseñé modelos y dashboards en Power BI sobre demanda operativa, tiempos de atención, incidentes, tendencias de resolución y uptime. Ingeniería y Gerencia los usaban para priorizar y asignar recursos.",
             "Extraje y analicé datos de SAP para procesos administrativos y operativos."
           ]
         },
@@ -129,7 +129,7 @@
           "name": "Automatización",
           "items": [
             "Reemplacé trabajo manual en planillas con automatismos en Google Apps Script que procesan, validan y sincronizan datos entre sistemas.",
-            "Implementé flujos event-driven en Node-RED integrando APIs REST.",
+            "Implementé flujos event-driven en Node-RED integrando APIs REST, que redujeron la intervención manual.",
             "Integré asistentes basados en LLMs, configurados con documentación interna, para responder consultas operativas recurrentes."
           ]
         },
@@ -138,7 +138,7 @@
           "items": [
             "Monitoricé máquinas virtuales, racks y redes Wi-Fi con Zabbix.",
             "Resolví incidentes críticos en guardias on-call, con reportes de cierre.",
-            "Armé la base de conocimiento y los SOPs que estandarizan el diagnóstico del equipo."
+            "Armé la base de conocimiento y los SOPs que estandarizan el diagnóstico y reducen el tiempo promedio de resolución del equipo."
           ]
         }
       ]
@@ -181,7 +181,7 @@
       "groups": [
         {
           "items": [
-            "Gestioné atención al cliente, pagos, facturación, cobranzas, arqueo de caja y conciliación bancaria."
+            "Gestioné atención al cliente, pagos, facturación, cobranzas, arqueo de caja y conciliación bancaria, con conocimientos de legislación laboral y gestión tributaria."
           ]
         }
       ]
@@ -215,15 +215,10 @@
       "text": "Python, ingeniería de datos, machine learning, deep learning, NLP, LLMs, RAG, agentes y Power BI avanzado con Microsoft Fabric."
     },
     {
-      "name": "Licenciatura en Sistemas",
+      "name": "Estudios de Licenciatura en Sistemas",
       "place": "Universidad ORT Uruguay",
-      "dates": "2023 – en curso",
-      "text": "Intercambio académico en la Facultad de Informática de la Universidade da Coruña."
-    },
-    {
-      "name": "Google Analytics 4",
-      "place": "Google Skillshop",
-      "dates": "dic. 2026"
+      "dates": "2023 – 2026",
+      "text": "SQL, programación y bases de datos."
     },
     {
       "name": "Crea agentes basados en IA generativa con Vertex AI y Flutter",
@@ -235,11 +230,11 @@
   "tools": [
     [
       "Análisis y BI",
-      "Power BI, Power Query, SQL, Google Analytics 4, Microsoft Fabric"
+      "Power BI, Power Query, SQL, Microsoft Fabric"
     ],
     [
       "Ingeniería de datos y ML",
-      "Python (más de 3 años), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"
+      "Python, PySpark, Databricks, Kedro, Google Cloud"
     ],
     [
       "Automatización",

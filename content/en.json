@@ -73,12 +73,13 @@
     {
       "label": "B.Sc. in Information Systems",
       "sub": "ORT Uruguay",
-      "dates": "2023 – in progress",
+      "dates": "2023 – 2026",
       "href": "#formacion",
       "kind": "study",
       "from": 2023,
       "to": 2027,
-      "fadeIn": true
+      "fadeIn": true,
+      "fadeOut": true
     },
     {
       "label": "Her-Labs",
@@ -119,9 +120,8 @@
         {
           "name": "Data and BI",
           "items": [
-            "Developed ETL processes that consolidate Oracle Database, telephony and Excel data, cleaned and transformed in Power Query.",
-            "Modeled schemas and JSON structures with Hackolade.",
-            "Designed Power BI models and dashboards on operational demand, handling times, incidents and uptime. Engineering and Management used them to prioritize and allocate resources.",
+            "Developed ETL processes that consolidate operational data from multiple sources (telephony database, Excel exports), cleaned and transformed in Power Query.",
+            "Designed Power BI models and dashboards on operational demand, handling times, incidents, resolution trends and uptime. Engineering and Management used them to prioritize and allocate resources.",
             "Extracted and analyzed SAP data for administrative and operational processes."
           ]
         },
@@ -129,7 +129,7 @@
           "name": "Automation",
           "items": [
             "Replaced manual spreadsheet work with Google Apps Script automations that process, validate and sync data between systems.",
-            "Implemented event-driven flows in Node-RED integrating REST APIs.",
+            "Implemented event-driven flows in Node-RED integrating REST APIs, which reduced manual intervention.",
             "Integrated LLM-based assistants, configured with internal documentation, to answer recurring operational queries."
           ]
         },
@@ -138,7 +138,7 @@
           "items": [
             "Monitored virtual machines, racks and Wi-Fi networks with Zabbix.",
             "Resolved critical incidents during on-call shifts, with closing reports.",
-            "Built the knowledge base and SOPs that standardize the team's diagnosis."
+            "Built the knowledge base and SOPs that standardize diagnosis and reduce the team's average resolution time."
           ]
         }
       ]
@@ -181,7 +181,7 @@
       "groups": [
         {
           "items": [
-            "Handled customer service, payments, invoicing, collections, cash counts and bank reconciliation."
+            "Handled customer service, payments, invoicing, collections, cash counts and bank reconciliation, applying knowledge of labor law and tax management."
           ]
         }
       ]
@@ -215,15 +215,10 @@
       "text": "Python, data engineering, machine learning, deep learning, NLP, LLMs, RAG, agents and advanced Power BI with Microsoft Fabric."
     },
     {
-      "name": "B.Sc. in Information Systems",
+      "name": "Coursework towards a B.Sc. in Information Systems",
       "place": "Universidad ORT Uruguay",
-      "dates": "2023 – in progress",
-      "text": "Academic exchange at the Faculty of Computer Science, Universidade da Coruña."
-    },
-    {
-      "name": "Google Analytics 4",
-      "place": "Google Skillshop",
-      "dates": "Dec 2026"
+      "dates": "2023 – 2026",
+      "text": "SQL, programming and databases."
     },
     {
       "name": "Build Generative AI Agents with Vertex AI and Flutter",
@@ -235,11 +230,11 @@
   "tools": [
     [
       "Analysis and BI",
-      "Power BI, Power Query, SQL, Google Analytics 4, Microsoft Fabric"
+      "Power BI, Power Query, SQL, Microsoft Fabric"
     ],
     [
       "Data engineering and ML",
-      "Python (3+ years), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"
+      "Python, PySpark, Databricks, Kedro, Google Cloud"
     ],
     [
       "Automation",
