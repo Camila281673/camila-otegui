@@ -67,7 +67,11 @@ h2{font-size:clamp(1.85rem,4vw,2.75rem);line-height:1.14;max-width:22em}h2 span{
 .groups{display:grid;gap:1.2rem;margin-top:1.1rem;max-width:50rem}h4{font-size:1.02rem;font-weight:600;color:var(--tag);margin-bottom:.35rem}
 .groups li{position:relative;padding-left:1.4rem}.groups li+li{margin-top:.4rem}.groups li::before{content:"+";position:absolute;left:0;font-family:var(--mono);color:var(--mint)}
 
-.notebook,.json,.term{margin-top:2.5rem}
+.letter>div:not(.win-bar){padding:clamp(1.4rem,4vw,2.75rem)}
+.letter blockquote{margin:0;font-size:clamp(1.45rem,3.2vw,2.15rem);line-height:1.25;letter-spacing:-.02em;font-weight:500;max-width:26em;text-wrap:balance}.letter blockquote p::before{content:"\201C";color:var(--amber)}.letter blockquote p::after{content:"\201D";color:var(--amber)}
+.letter .by{display:grid;margin-top:1.3rem;font-size:1.05rem}.by span{color:var(--muted)}.letter .second{border-top:1px solid var(--line)}.letter .second blockquote{font-size:clamp(1.2rem,2.4vw,1.5rem);line-height:1.35}.letter .second .by{margin-top:.9rem}
+.letter details{margin-top:1.4rem}.letter summary{display:inline-block;padding:.35rem 0;font-weight:600;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}.letter details p{margin-top:1rem;max-width:44rem}
+.letter,.notebook,.json,.term{margin-top:2.5rem}
 .cell{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1.25rem 1.4rem}.cell+.cell{border-top:1px solid var(--line)}.n{color:var(--blue)}.n.out{color:var(--amber)}
 .cell dl>div{display:grid;grid-template-columns:12.5rem 1fr;gap:.5rem 1rem;padding:.75rem 0;border-bottom:1px solid var(--line)}.cell dl>div:first-child{padding-top:0}.cell dl>div:last-child{border:0;padding-bottom:0}dt{font-weight:600}
 .code{padding:1.25rem 1.4rem}.code p{--i:calc(var(--n)*1.6em);padding-left:calc(var(--i) + 1.6em);text-indent:-1.6em;overflow-wrap:anywhere}
