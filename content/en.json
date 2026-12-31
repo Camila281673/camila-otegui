@@ -1,0 +1,87 @@
+{
+  "lang": "en", "path": "/en/", "otherPath": "/", "otherLabel": "Español", "otherLang": "es",
+  "pdf": "/CV_Camila_Otegui_EN.pdf",
+  "title": "Camila Otegui, data analyst",
+  "description": "Data analyst based in A Coruña, Spain. ETL, Power BI, Python and automation on real operational data.",
+  "role": "Data analyst",
+  "skip": "Skip to content", "themeLabel": "Switch between light and dark theme", "menuLabel": "Sections",
+  "nav": [["#experiencia", "Experience"], ["#proyecto", "Project"], ["#formacion", "Education"], ["#herramientas", "Tools"], ["#contacto", "Contact"]],
+  "headline": "I analyze data, and I know the systems that produce it.",
+  "lead": "I'm Camila Otegui, a data analyst. I build ETL processes, Power BI models and automations on real operational data. I come from technical support, so I know how data is generated and where it tends to break.",
+  "facts": ["A Coruña, Spain", "Work permit in Spain", "Available immediately"],
+  "photoAlt": "Portrait of Camila Otegui",
+  "download": "Download CV", "write": "Email me",
+  "timelineTitle": "My path, from 2019 to today",
+  "timelineNote": "Faded ends mark dates known only by year.",
+  "work": "Work", "study": "Studies",
+  "timeline": [
+    {"label": "República Microfinanzas", "sub": "Administration", "dates": "2019 – 2021", "href": "#republica", "kind": "work", "from": 2019, "to": 2022, "fadeIn": true, "fadeOut": true},
+    {"label": "CIEMSA", "sub": "Traffic control", "dates": "2022 – 2024", "href": "#ciemsa", "kind": "work", "from": 2022, "to": 2025, "fadeIn": true, "fadeOut": true},
+    {"label": "B.Sc. in Information Systems", "sub": "ORT Uruguay", "dates": "2023 – in progress", "href": "#formacion", "kind": "study", "from": 2023, "to": 2027, "fadeIn": true},
+    {"label": "Her-Labs", "sub": "Cybersecurity", "dates": "Dec 2023 – Apr 2025", "href": "#herlabs", "kind": "work", "from": 2023.917, "to": 2025.333},
+    {"label": "Foxsys", "sub": "Automation and data", "dates": "2024 – Sep 2026", "href": "#foxsys", "kind": "work", "from": 2024, "to": 2026.75, "fadeIn": true},
+    {"label": "Diploma in Data and AI", "sub": "UTEC and Tec de Monterrey", "dates": "Mar – Dec 2026", "href": "#formacion", "kind": "study", "from": 2026.167, "to": 2027}
+  ],
+  "expTitle": "Experience",
+  "jobs": [
+    {"id": "foxsys", "company": "Foxsys", "role": "L1 to L2 Technician, Automation and Data", "dates": "2024 – Sep 2026",
+     "groups": [
+       {"name": "Data and BI", "items": [
+         "Developed ETL processes that consolidate Oracle Database, telephony and Excel data, cleaned and transformed in Power Query.",
+         "Modeled schemas and JSON structures with Hackolade.",
+         "Designed Power BI models and dashboards on operational demand, handling times, incidents and uptime. Engineering and Management used them to prioritize and allocate resources.",
+         "Extracted and analyzed SAP data for administrative and operational processes."]},
+       {"name": "Automation", "items": [
+         "Replaced manual spreadsheet work with Google Apps Script automations that process, validate and sync data between systems.",
+         "Implemented event-driven flows in Node-RED integrating REST APIs.",
+         "Integrated LLM-based assistants, configured with internal documentation, to answer recurring operational queries."]},
+       {"name": "Operations", "items": [
+         "Monitored virtual machines, racks and Wi-Fi networks with Zabbix.",
+         "Resolved critical incidents during on-call shifts, with closing reports.",
+         "Built the knowledge base and SOPs that standardize the team's diagnosis."]}
+     ]},
+    {"id": "herlabs", "company": "Her-Labs", "role": "Intern, Cybersecurity and Infrastructure (remote)", "dates": "Dec 2023 – Apr 2025",
+     "groups": [{"items": [
+       "Assessed vulnerabilities with OpenVAS (Greenbone) and compared findings across periods to measure how effective remediation was.",
+       "Analyzed network security configurations: VLANs, authentication and SNMP.",
+       "Monitored systems with Prometheus and Grafana, and analyzed traffic with Wireshark."]}]},
+    {"id": "ciemsa", "company": "CIEMSA", "role": "Technical Operator, Traffic Control Center", "dates": "2022 – 2024",
+     "groups": [{"items": [
+       "Followed traffic flow in real time through cameras and metrics, adjusting traffic light plans for incidents and changes in demand.",
+       "Updated roadside information panels and gave remote support to field technicians.",
+       "Documented status, incidents and actions in continuous operational reports."]}]},
+    {"id": "republica", "company": "República Microfinanzas", "role": "Administrative Assistant", "dates": "2019 – 2021",
+     "groups": [{"items": ["Handled customer service, payments, invoicing, collections, cash counts and bank reconciliation."]}]}
+  ],
+  "projTitle": "Forecasting weekly demand at an airport cargo terminal",
+  "projIntro": "Team capstone project for the Diploma, using real data. The question: can next week's workload be anticipated, so the team can be organized better?",
+  "projPoints": [
+    ["Data", "Reproducible ETL in Python, Kedro and PySpark on Databricks."],
+    ["Features", "Lags, rolling statistics and cyclical encoding of the calendar."],
+    ["Evaluation", "Models compared against simple baselines, with results by customer category."],
+    ["Delivery", "An upper bound for demand, a busier-week alert and a calendar rule for operations."]
+  ],
+  "valTitle": "How we validated it",
+  "valText": "Eight cuts in time. In each one the model learns only from the past, 7 days are dropped so no information leaks, and it is evaluated on what comes next.",
+  "valLegend": ["Training", "7-day embargo", "Evaluation"],
+  "valCaption": "Illustrative diagram, not to scale.",
+  "eduTitle": "Education",
+  "education": [
+    {"name": "Diploma in Data Analytics and Applied AI", "place": "UTEC and Tecnológico de Monterrey, 340 hours", "dates": "Mar – Dec 2026", "text": "Python, data engineering, machine learning, deep learning, NLP, LLMs, RAG, agents and advanced Power BI with Microsoft Fabric."},
+    {"name": "B.Sc. in Information Systems", "place": "Universidad ORT Uruguay", "dates": "2023 – in progress", "text": "Academic exchange at the Faculty of Computer Science, Universidade da Coruña."},
+    {"name": "Google Analytics 4", "place": "Google Skillshop", "dates": "Dec 2026"},
+    {"name": "Build Generative AI Agents with Vertex AI and Flutter", "place": "Google Cloud and Coursera", "dates": "May 2026"}
+  ],
+  "toolsTitle": "Tools",
+  "tools": [
+    ["Analysis and BI", "Power BI, Power Query, SQL, Google Analytics 4, Microsoft Fabric"],
+    ["Data engineering and ML", "Python (3+ years), PySpark, Databricks, Kedro, Oracle, Hackolade, Google Cloud"],
+    ["Automation", "Google Apps Script, Node-RED, REST APIs, LLMs, Git and GitHub"],
+    ["Infrastructure", "Zabbix, Grafana, Prometheus, Wireshark, OpenVAS, SAP"],
+    ["Languages", "Native Spanish, intermediate English"]
+  ],
+  "contactTitle": "Let's talk",
+  "contactText": "I'm looking for a team where data supports real decisions.",
+  "summary": "Data analyst with hands-on experience in ETL, modeling and visualization on real operational data. I have built processes from multiple sources, designed Power BI models for Engineering and Management, and contributed to a forecasting project with time-based validation on Databricks. My background in technical support helps me understand the processes that generate data and where they fail.",
+  "summaryTitle": "Profile", "projShort": "Capstone project"
+}
