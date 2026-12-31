@@ -1,0 +1,32 @@
+{
+  "orden": 10,
+  "herramientas": [
+    "Power BI",
+    "SQL"
+  ],
+  "codigo": "",
+  "web": "",
+  "video": "",
+  "es": {
+    "titulo": "Nombre del proyecto",
+    "fecha": "2026",
+    "resumen": "Una o dos frases: qué problema resuelve.",
+    "descripcion": [
+      "Un párrafo con el contexto.",
+      "Otro párrafo, si hace falta."
+    ],
+    "puntos": [
+      [
+        "Datos",
+        "Qué datos usaste."
+      ],
+      [
+        "Resultado",
+        "Qué se logró."
+      ]
+    ],
+    "imagenes": {
+      "captura.png": "Texto que explica la imagen"
+    }
+  }
+}
