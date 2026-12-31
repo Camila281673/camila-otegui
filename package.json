@@ -1,0 +1,5 @@
+{
+  "name": "camila-otegui",
+  "private": true,
+  "scripts": { "build": "node build.js" }
+}
