@@ -9,32 +9,31 @@
   "description": "Data analyst based in A Coruña, Spain. Power BI, SQL, Python, ETL, PySpark, Databricks, machine learning and applied AI on real operational data.",
   "role": "Data analyst | BI, ETL, machine learning and applied AI",
   "skip": "Skip to content",
-  "themeLabel": "Switch between light and dark theme",
   "menuLabel": "Sections",
   "nav": [
-    [
-      "#experiencia",
-      "Experience"
-    ],
     [
       "#proyectos",
       "Projects"
     ],
     [
-      "#formacion",
-      "Education"
+      "#experiencia",
+      "Experience"
     ],
     [
       "#herramientas",
       "Tools"
     ],
     [
+      "#formacion",
+      "Education"
+    ],
+    [
       "#contacto",
       "Contact"
     ]
   ],
-  "headline": "I turn scattered data into models and dashboards for better decisions.",
-  "lead": "I'm Camila Otegui, a data analyst. I work with Power BI, SQL, Python and ETL processes on real operational data, and I apply machine learning and AI. I also know the infrastructure that produces the data.",
+  "headline": "Data analyst in A Coruña, Spain",
+  "lead": "I turn scattered data into models and dashboards for better decisions. I work with Power BI, SQL, Python and ETL processes, and I apply machine learning and AI.",
   "facts": [
     "A Coruña, Spain",
     "Work permit in Spain",
@@ -76,7 +75,8 @@
             "Built the knowledge base and SOPs that standardize diagnosis and reduce the team's average resolution time."
           ]
         }
-      ]
+      ],
+      "tag": "data"
     },
     {
       "id": "herlabs",
@@ -91,7 +91,8 @@
             "Monitored systems with Prometheus and Grafana, and analyzed traffic with Wireshark."
           ]
         }
-      ]
+      ],
+      "tag": "infra"
     },
     {
       "id": "ciemsa",
@@ -106,7 +107,8 @@
             "Documented status, incidents and actions in continuous operational reports."
           ]
         }
-      ]
+      ],
+      "tag": "ops"
     },
     {
       "id": "republica",
@@ -119,7 +121,8 @@
             "Handled customer service, payments, invoicing, collections, cash counts and bank reconciliation, applying knowledge of labor law and tax management."
           ]
         }
-      ]
+      ],
+      "tag": "ops"
     }
   ],
   "projTitle": "Forecasting weekly demand at an airport cargo terminal",
@@ -194,7 +197,7 @@
   "summaryTitle": "Profile",
   "projShort": "Capstone project",
   "projectsTitle": "Projects",
-  "projectsIntro": "Pick one to see it.",
+  "projectsIntro": "Data, machine learning and applied AI.",
   "projectsPath": "/en/projects/",
   "seeProject": "See project",
   "allProjects": "All projects",
@@ -207,5 +210,142 @@
   "openPdf": "Open the PDF",
   "toolsUsed": "Tools",
   "seeAllProjects": "See all projects",
-  "projectsLead": "Data, automation and AI work. Pick one to see how it works."
+  "projectsLead": "Data, automation and AI work. Pick one to see how it works.",
+  "seeWork": "See projects",
+  "toTop": "Back to top",
+  "queriesLabel": "Queries about my profile",
+  "rowsLabel": "rows",
+  "queries": [
+    {
+      "file": "results.sql",
+      "sql": [
+        "SELECT result, tool",
+        "FROM experience",
+        "WHERE area IN ('data', 'AI');"
+      ],
+      "cols": [
+        "result",
+        "tool"
+      ],
+      "rows": [
+        [
+          "Engineering KPI dashboard",
+          "Power BI"
+        ],
+        [
+          "ETL for telephony and Excel data",
+          "Power Query"
+        ],
+        [
+          "AI assistants for recurring queries",
+          "LLM"
+        ],
+        [
+          "Automated flows between systems",
+          "Node-RED, REST APIs"
+        ]
+      ]
+    },
+    {
+      "file": "projects.sql",
+      "sql": [
+        "SELECT project, tools",
+        "FROM projects;"
+      ],
+      "cols": [
+        "project",
+        "tools"
+      ],
+      "projects": true
+    },
+    {
+      "file": "education.sql",
+      "sql": [
+        "SELECT study, dates",
+        "FROM education",
+        "ORDER BY dates DESC;"
+      ],
+      "cols": [
+        "study",
+        "dates"
+      ],
+      "rows": [
+        [
+          "Diploma in Data Analytics and Applied AI",
+          "2026"
+        ],
+        [
+          "AI agents with Vertex AI and Flutter",
+          "2026"
+        ],
+        [
+          "Coursework towards a B.Sc. in Information Systems",
+          "2023 – 2026"
+        ]
+      ]
+    },
+    {
+      "file": "availability.sql",
+      "sql": [
+        "SELECT detail, value",
+        "FROM camila;"
+      ],
+      "cols": [
+        "detail",
+        "value"
+      ],
+      "rows": [
+        [
+          "Location",
+          "A Coruña, Spain"
+        ],
+        [
+          "Work permit",
+          "Yes, in Spain"
+        ],
+        [
+          "Start date",
+          "Immediate"
+        ],
+        [
+          "Languages",
+          "Native Spanish, English (B2)"
+        ]
+      ]
+    }
+  ],
+  "about": [
+    "I come from IT support, so I understand the infrastructure that produces the data.",
+    "Now I turn it into models, dashboards and automations that support decisions."
+  ],
+  "expIntro": "From technical support to data.",
+  "gitName": "career",
+  "tagNames": {
+    "data": "data and AI",
+    "infra": "infrastructure",
+    "ops": "operations"
+  },
+  "toolsIntro": "What I use in each area.",
+  "notebook": {
+    "file": "tools.ipynb",
+    "csv": "camila.csv",
+    "group": "area",
+    "col": "tool"
+  },
+  "eduIntro": "Data and AI, on a systems background.",
+  "eduKeys": [
+    "title",
+    "school",
+    "dates",
+    "topics",
+    "education.json"
+  ],
+  "term": {
+    "title": "contact",
+    "who": "Camila Otegui, data analyst in A Coruña, Spain.",
+    "file": "looking_for.txt",
+    "run": "contact.sh"
+  },
+  "copy": "Copy email",
+  "copied": "Email copied"
 }

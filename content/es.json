@@ -9,32 +9,31 @@
   "description": "Analista de datos en A Coruña. Power BI, SQL, Python, ETL, PySpark, Databricks, machine learning e IA aplicada sobre datos operativos reales.",
   "role": "Analista de datos | BI, ETL, machine learning e IA aplicada",
   "skip": "Saltar al contenido",
-  "themeLabel": "Cambiar tema claro u oscuro",
   "menuLabel": "Secciones",
   "nav": [
-    [
-      "#experiencia",
-      "Experiencia"
-    ],
     [
       "#proyectos",
       "Proyectos"
     ],
     [
-      "#formacion",
-      "Formación"
+      "#experiencia",
+      "Experiencia"
     ],
     [
       "#herramientas",
       "Herramientas"
     ],
     [
+      "#formacion",
+      "Formación"
+    ],
+    [
       "#contacto",
       "Contacto"
     ]
   ],
-  "headline": "Convierto datos dispersos en modelos y tableros para decidir mejor.",
-  "lead": "Soy Camila Otegui, analista de datos. Trabajo con Power BI, SQL, Python y procesos ETL sobre datos operativos reales, y aplico machine learning e IA. También conozco la infraestructura que genera los datos.",
+  "headline": "Analista de datos en A Coruña",
+  "lead": "Convierto datos dispersos en modelos y tableros para decidir mejor. Trabajo con Power BI, SQL, Python y procesos ETL, y aplico machine learning e IA.",
   "facts": [
     "A Coruña, España",
     "Permiso de trabajo en España",
@@ -76,7 +75,8 @@
             "Armé la base de conocimiento y los SOPs que estandarizan el diagnóstico y reducen el tiempo promedio de resolución del equipo."
           ]
         }
-      ]
+      ],
+      "tag": "data"
     },
     {
       "id": "herlabs",
@@ -91,7 +91,8 @@
             "Monitoricé sistemas con Prometheus y Grafana, y analicé tráfico con Wireshark."
           ]
         }
-      ]
+      ],
+      "tag": "infra"
     },
     {
       "id": "ciemsa",
@@ -106,7 +107,8 @@
             "Documenté estado, incidencias y acciones en reportes operativos continuos."
           ]
         }
-      ]
+      ],
+      "tag": "ops"
     },
     {
       "id": "republica",
@@ -119,7 +121,8 @@
             "Gestioné atención al cliente, pagos, facturación, cobranzas, arqueo de caja y conciliación bancaria, con conocimientos de legislación laboral y gestión tributaria."
           ]
         }
-      ]
+      ],
+      "tag": "ops"
     }
   ],
   "projTitle": "Predecir la demanda semanal de una terminal de carga aeroportuaria",
@@ -194,7 +197,7 @@
   "summaryTitle": "Perfil",
   "projShort": "Proyecto final",
   "projectsTitle": "Proyectos",
-  "projectsIntro": "Elige uno para verlo.",
+  "projectsIntro": "Datos, machine learning e IA aplicada.",
   "projectsPath": "/proyectos/",
   "seeProject": "Ver proyecto",
   "allProjects": "Todos los proyectos",
@@ -207,5 +210,142 @@
   "openPdf": "Abrir el PDF",
   "toolsUsed": "Herramientas",
   "seeAllProjects": "Ver todos los proyectos",
-  "projectsLead": "Trabajos de datos, automatización e IA. Elige uno para ver cómo funciona."
+  "projectsLead": "Trabajos de datos, automatización e IA. Elige uno para ver cómo funciona.",
+  "seeWork": "Ver proyectos",
+  "toTop": "Volver arriba",
+  "queriesLabel": "Consultas sobre mi perfil",
+  "rowsLabel": "filas",
+  "queries": [
+    {
+      "file": "logros.sql",
+      "sql": [
+        "SELECT logro, herramienta",
+        "FROM experiencia",
+        "WHERE area IN ('datos', 'IA');"
+      ],
+      "cols": [
+        "logro",
+        "herramienta"
+      ],
+      "rows": [
+        [
+          "Tablero de KPIs de Ingeniería",
+          "Power BI"
+        ],
+        [
+          "ETL de telefonía y Excel",
+          "Power Query"
+        ],
+        [
+          "Asistentes de IA para consultas recurrentes",
+          "LLM"
+        ],
+        [
+          "Flujos automáticos entre sistemas",
+          "Node-RED, APIs REST"
+        ]
+      ]
+    },
+    {
+      "file": "proyectos.sql",
+      "sql": [
+        "SELECT proyecto, herramientas",
+        "FROM proyectos;"
+      ],
+      "cols": [
+        "proyecto",
+        "herramientas"
+      ],
+      "projects": true
+    },
+    {
+      "file": "formacion.sql",
+      "sql": [
+        "SELECT estudio, fechas",
+        "FROM formacion",
+        "ORDER BY fechas DESC;"
+      ],
+      "cols": [
+        "estudio",
+        "fechas"
+      ],
+      "rows": [
+        [
+          "Diplomado en Analítica de Datos e IA Aplicada",
+          "2026"
+        ],
+        [
+          "Agentes de IA con Vertex AI y Flutter",
+          "2026"
+        ],
+        [
+          "Estudios de Licenciatura en Sistemas",
+          "2023 – 2026"
+        ]
+      ]
+    },
+    {
+      "file": "disponibilidad.sql",
+      "sql": [
+        "SELECT dato, valor",
+        "FROM camila;"
+      ],
+      "cols": [
+        "dato",
+        "valor"
+      ],
+      "rows": [
+        [
+          "Ubicación",
+          "A Coruña, España"
+        ],
+        [
+          "Permiso de trabajo",
+          "Sí, en España"
+        ],
+        [
+          "Incorporación",
+          "Inmediata"
+        ],
+        [
+          "Idiomas",
+          "Español nativo, inglés B2"
+        ]
+      ]
+    }
+  ],
+  "about": [
+    "Vengo del soporte IT, así que entiendo la infraestructura que genera los datos.",
+    "Ahora los convierto en modelos, tableros y automatizaciones que ayudan a decidir."
+  ],
+  "expIntro": "Del soporte técnico a los datos.",
+  "gitName": "carrera",
+  "tagNames": {
+    "data": "datos e IA",
+    "infra": "infraestructura",
+    "ops": "operaciones"
+  },
+  "toolsIntro": "Lo que uso en cada área.",
+  "notebook": {
+    "file": "herramientas.ipynb",
+    "csv": "camila.csv",
+    "group": "area",
+    "col": "herramienta"
+  },
+  "eduIntro": "Datos e IA, sobre una base de sistemas.",
+  "eduKeys": [
+    "titulo",
+    "centro",
+    "fechas",
+    "temario",
+    "formacion.json"
+  ],
+  "term": {
+    "title": "contacto",
+    "who": "Camila Otegui, analista de datos en A Coruña.",
+    "file": "busco.txt",
+    "run": "contacto.sh"
+  },
+  "copy": "Copiar correo",
+  "copied": "Correo copiado"
 }
