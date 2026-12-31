@@ -347,5 +347,26 @@
     "run": "contact.sh"
   },
   "copy": "Copy email",
-  "copied": "Email copied"
+  "copied": "Email copied",
+  "recommendation": {
+    "title": "Recommendations",
+    "intro": "From the head of Engineering at Foxsys and a professor at ORT.",
+    "file": "recommendations.md",
+    "quote": "She doesn't just resolve the incident; she works to make sure the problem doesn't happen again.",
+    "name": "Vaneska Cruz, Eng.",
+    "role": "Head of Engineering, Foxsys",
+    "more": "Read more of the letter",
+    "note": "Excerpt from the letter dated 2 September 2026, translated from Spanish.",
+    "text": [
+      "I hereby recommend Camila Otegui, who has worked at Foxsys since April 2024 in the Engineering and Technology Infrastructure area, which I lead. […] I have followed her performance closely throughout her time at the company, taking part in the decisions about her promotion.",
+      "She joined the company as a Level 1 Support Technician and, after showing technical strength and autonomy in resolving incidents, was promoted to Level 2 Technician. […] This progression reflects sustained growth in responsibility and technical trust over two and a half years.",
+      "Beyond her operational tasks, Camila took an active part in building the Engineering area's KPI dashboard, and collaborated on automations that reduced manual work and improved the team's response times. This kind of initiative, beyond what is strictly assigned, is what I value most about her profile.",
+      "She is a reliable, organized professional with a great attitude towards teamwork. Her decision to continue her career in Spain is a personal development project and has my full support."
+    ],
+    "second": {
+      "quote": "From the start, she showed above-average analytical ability.",
+      "name": "Natalia De Vita",
+      "role": "Professor of Marketing and Digital Products, Universidad ORT Uruguay (translated from Spanish)"
+    }
+  }
 }

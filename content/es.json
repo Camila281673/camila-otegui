@@ -347,5 +347,26 @@
     "run": "contacto.sh"
   },
   "copy": "Copiar correo",
-  "copied": "Correo copiado"
+  "copied": "Correo copiado",
+  "recommendation": {
+    "title": "Recomendaciones",
+    "intro": "De la jefa de Ingeniería en Foxsys y de una profesora de ORT.",
+    "file": "recomendaciones.md",
+    "quote": "No se limita a resolver la incidencia, sino que trabaja para que el problema no se repita.",
+    "name": "Ing. Vaneska Cruz",
+    "role": "Jefa de Área de Ingeniería, Foxsys",
+    "more": "Leer más de la carta",
+    "note": "Extracto de la carta del 2 de septiembre de 2026.",
+    "text": [
+      "Por medio de la presente recomiendo a Camila Otegui, quien se desempeña en Foxsys desde abril 2024 hasta la fecha en el área de Ingeniería e Infraestructura Tecnológica, área que dirijo. […] He seguido su desempeño de cerca a lo largo de todo su recorrido en la empresa, participando en las decisiones sobre su promoción.",
+      "Ingresó a la empresa como Técnica de Soporte de Nivel 1 y, tras demostrar solidez técnica y autonomía en la resolución de incidencias, fue promovida a Técnica de Nivel 2. […] Esta progresión refleja una evolución sostenida en responsabilidad y confianza técnica a lo largo de dos años y medio.",
+      "Además de sus tareas operativas, Camila participó activamente en la construcción del tablero de indicadores (KPI) del área de Ingeniería, y colaboró en el desarrollo de automatizaciones que redujeron tareas manuales y mejoraron los tiempos de respuesta del equipo. Este tipo de iniciativa, por fuera de lo estrictamente asignado, es lo que más valoro de su perfil.",
+      "Es una profesional fiable, ordenada y con muy buena disposición para el trabajo en equipo. Su decisión de continuar su carrera en España responde a un proyecto personal de desarrollo y cuenta con todo mi apoyo."
+    ],
+    "second": {
+      "quote": "Desde el inicio demostró una capacidad analítica por encima del promedio.",
+      "name": "Natalia De Vita",
+      "role": "Profesora de Marketing y Productos Digitales, Universidad ORT Uruguay"
+    }
+  }
 }
